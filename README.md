@@ -24,3 +24,30 @@ lalu lanjut ke pembuatan tabelnya dan selanjutnya ada insert, update, delete dan
 alur dari tabelnya sendiri yaitu ada kolom kolomnya untuk mengisi nama, harga, id dan combo box untuk kategori dan radio button untuk kondisi lalu bisa diisi lalu diadd
 kalu di update bisa dengan memencet salah satu data yang ada di tabel lalu ubah atribut yang ingin diubah dan update, dan untuk delete hanya pencet data yang ingin di delete lalu pencet delete
 
+saat mengisi data
+![Dokumentasi](Dokumentasi/add1.png)
+
+setelah data diisi lalu di add
+![Dokumentasi](Dokumentasi/add2.png)
+
+saat ingin mengupdate data
+![Dokumentasi](Dokumentasi/update1.png)
+
+saat data sudah diupdate
+![Dokumentasi](Dokumentasi/update2.png)
+
+saat ingin mendelete data
+![Dokumentasi](Dokumentasi/delete1.png)
+
+saat data sudah berhasil dihapus
+![Dokumentasi](Dokumentasi/delete2.png)
+
+saat ingin mendelete data
+![Dokumentasi](Dokumentasi/delete3.png)
+
+saat membatalkan delete data
+![Dokumentasi](Dokumentasi/delete4.png)
+
+
+
+
